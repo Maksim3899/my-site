@@ -1,0 +1,168 @@
+<!DOCTYPE HTML>
+<html>
+<div class="cursor-trail"></div>
+
+
+<style>
+  body {
+    background: #0f0f12;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+  .cursor-trail {
+    position: absolute;
+    top: 0; left: 0;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease, background 0.2s;
+  }
+</style>
+
+<script>
+  const trail = document.querySelector('.cursor-trail');
+  document.addEventListener('mousemove', e => {
+    const x = e.clientX;
+    const y = e.clientY;
+    trail.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
+  });
+</script>
+
+
+<body>
+<head>
+
+<h2 class="wave-text">Привет! это мой сайт!</h2>
+
+<style>
+  .wave-text {
+    font-size: 2.5rem; color: white;
+    text-align: center;
+  }
+  .wave-text span {
+    display: inline-block;
+    animation: bounce 0.7s ease-in-out infinite alternate;
+  }
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-15px); }
+  }
+</style>
+
+<script>
+  const text = document.querySelector('.wave-text');
+  const str = text.innerText;
+  text.innerHTML = '';
+  [...str].forEach((char, i) => {
+    const span = document.createElement('span');
+    span.textContent = char === ' ' ? '\u00A0' : char;
+    span.style.animationDelay = `${i * 0.1}s`;
+    text.appendChild(span);
+  });
+</script>
+
+
+
+
+
+<a href="https://vk.com/maksimdrz" target="_blank">Моя страница ВКонтакте</a>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>мой сайт</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1a1a2e;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    h2 { text-align: center; }
+
+    .carousel-container {
+      position: relative;
+      max-width: 600px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      cursor: pointer;
+      border-radius: 6px;
+      z-index: 10;
+      user-select: none;
+    }
+
+    .btn:hover { background: rgba(255,255,255,0.2); }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+  </style>
+</head>
+<body>
+
+<div class="gallery-grid">
+  <img src="mod1.jpg" alt="фото 1 ">
+  <img src="mod2.jpg" alt="фото 2 ">
+  <img src="mod3.jpg" alt="фото 3 ">
+</div>
+
+<style>
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    padding: 20px;
+  }
+  .gallery-grid img {
+    width: 100%; height: auto; border-radius: 8px;
+    transition: transform 0.3s, filter 0.3s;
+  }
+  .gallery-grid:hover img {
+    filter: brightness(0.4) grayscale(1);
+  }
+  .gallery-grid img:not(:hover) {
+    opacity: 0.8;
+  }
+  .gallery-grid img:hover {
+    transform: scale(1.05);
+    filter: brightness(1) grayscale(0);
+  }
+</style>
+
+
+
+<footer style="background:#222; color:#ffffff; text-align:center; padding:20px; margin-top:40px;">
+  &copy; 2026 by Maksim.
+</footer>
+
+</head>
+</body>
+  <link rel="icon" type="image/png" href="icon.png">
+</html>
